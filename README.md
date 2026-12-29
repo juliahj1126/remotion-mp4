@@ -32,3 +32,8 @@ Remotion으로 만든 MP4 영상 모음입니다.
 ## 라이선스
 
 **무단 사용 금지.** 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.
+
+## 제작 방법 (SKILL.md)
+
+- [버스 영상](skills/BusRide_4319/SKILL.md)
+- [VELNUIT 홍보 영상](skills/VELNUIT_promo_87s/SKILL.md)
