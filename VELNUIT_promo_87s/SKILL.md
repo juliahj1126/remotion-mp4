@@ -5,7 +5,7 @@ description: 제품 이미지로 여러 장면의 화장품 홍보 영상을 Rem
 
 # 핸드크림 홍보 영상 (VELNUIT_promo_87s)
 
-결과물: [`VELNUIT_promo_87s.mp4`](../../VELNUIT_promo_87s.mp4) · 87초 · 1920×1080 · 30fps · 음악 포함 · 20장면
+결과물: [`VELNUIT_promo_87s.mp4`](VELNUIT_promo_87s.mp4) · 87초 · 1920×1080 · 30fps · 음악 포함 · 20장면
 
 > MAISON VELNUIT는 가상의 브랜드이며, 영상 속 수치와 SNS 계정은 예시입니다.
 

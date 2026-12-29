@@ -1,0 +1,39 @@
+{
+  "observedAt": 1798430833,
+  "temp": 2.92,
+  "feelsLike": -0.77,
+  "humidity": 35,
+  "wind": 4.12,
+  "id": 800,
+  "description": "맑음",
+  "hours": [
+    {
+      "at": 1798437600,
+      "temp": 2.42,
+      "pop": 0,
+      "id": 800,
+      "description": "맑음"
+    },
+    {
+      "at": 1798448400,
+      "temp": 1.08,
+      "pop": 0,
+      "id": 801,
+      "description": "약간의 구름이 낀 하늘"
+    },
+    {
+      "at": 1798459200,
+      "temp": -1.53,
+      "pop": 0,
+      "id": 801,
+      "description": "약간의 구름이 낀 하늘"
+    },
+    {
+      "at": 1798470000,
+      "temp": -2.52,
+      "pop": 0,
+      "id": 800,
+      "description": "맑음"
+    }
+  ]
+}
